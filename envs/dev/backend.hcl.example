@@ -1,0 +1,5 @@
+bucket         = "your-tfstate-bucket"
+key            = "landing-zone/dev.tfstate"
+region         = "eu-north-1"
+dynamodb_table = "your-tfstate-locks-table"
+encrypt        = true

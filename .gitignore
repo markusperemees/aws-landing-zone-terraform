@@ -1,0 +1,33 @@
+# Terraform working directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files (often contain environment-specific or sensitive values)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Environment-specific backend config (may expose infra naming details)
+envs/**/backend.hcl
+!envs/**/backend.hcl.example
+
+# Terraform crash and override files
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI config files
+.terraformrc
+terraform.rc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
